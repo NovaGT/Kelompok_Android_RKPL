@@ -52,17 +52,17 @@ kelompok.
 >
 > A. **Cocokkan tag dengan master data di MySQL**
 >
-> <img src="/docs/media/2.png"
+> <img src="media/2.png"
 > style="width:6.49306in;height:1.99306in" />
 >
 > **Membandingkan hasilnya dengan tag di InfluxDB**
 >
-> <img src="/docs/media/3.png"
+> <img src="media/3.png"
 > style="width:6.49306in;height:3.13194in" />
 >
 > B. **Cocokkan jumlah data**
 >
-> <img src="/docs/media/4.png"
+> <img src="media/4.png"
 > style="width:6.49306in;height:3.125in" />
 
 2\. Pastikan seluruh rancangan entitas, atribut, relasi, dan skema di
@@ -71,27 +71,27 @@ tersebut.
 
 Perintah Select:
 
-<img src="/docs/media/5.png"
+<img src="media/5.png"
 style="width:6.49097in;height:1.31458in" />
 
 Hasil Select:
 
-<img src="/docs/media/6.png"
+<img src="media/6.png"
 style="width:6.5in;height:3.41667in" />
 
 Hasil Insert
 
-<img src="/docs/media/7.png"
+<img src="media/7.png"
 style="width:6.49097in;height:3.33333in" />
 
 Hasil Update
 
-<img src="/docs/media/8.png"
+<img src="media/8.png"
 style="width:6.5in;height:3.37014in" />
 
 Hasil Delete
 
-<img src="/docs/media/9.png"
+<img src="media/9.png"
 style="width:6.48125in;height:3.43542in" />
 
 3\. Lengkapi skrip pembuatan struktur dan data uji agar database dapat
@@ -216,21 +216,21 @@ sebagai tag pada measurement pemakaian_listrik sebagai penghubung logis
 
 | Operasi | Perintah yang dijalankan | Hasil / Kondisi Data Setelah Eksekusi |
 |---|---|---|
-| Select | Query Flux (lihat `../target-db/query_influx.flux`, nomor 4):<br>![Perintah Select](/docs/media/10.png) | ![Hasil Select](/docs/media/11.png) |
-| Insert | `python create_satu_file.py` (lihat `../target-db/create_satu_file.py`) | ![Hasil Insert](/docs/media/12.png) |
-| Update | `python update_satu_file.py` (lihat `../target-db/update_satu_file.py`) | ![Hasil Update](/docs/media/13.png) |
-| Delete | `python delete_satu_file.py` (lihat `../target-db/delete_satu_file.py`) | ![Hasil Delete](/docs/media/14.png) |
+| Select | Query Flux (lihat `../target-db/query_influx.flux`, nomor 4):<br>![Perintah Select](media/10.png) | ![Hasil Select](media/11.png) |
+| Insert | `python create_satu_file.py` (lihat `../target-db/create_satu_file.py`) | ![Hasil Insert](media/12.png) |
+| Update | `python update_satu_file.py` (lihat `../target-db/update_satu_file.py`) | ![Hasil Update](media/13.png) |
+| Delete | `python delete_satu_file.py` (lihat `../target-db/delete_satu_file.py`) | ![Hasil Delete](media/14.png) |
 
 Lampiran Screenshot Lebih Jelas:
 
 Perintah Select:
 
-<img src="/docs/media/15.png"
+<img src="media/15.png"
 style="width:6.49097in;height:1.31458in" />
 
 Hasil Select:
 
-<img src="/docs/media/16.png"
+<img src="media/16.png"
 style="width:6.5in;height:3.41667in" />
 
 Catatan: perintah insert, update, dan delete tidak dilakukan langsung
@@ -238,17 +238,17 @@ melalui influxdb, namun menggunakan kode program python
 
 Hasil Insert
 
-<img src="/docs/media/17.png"
+<img src="media/17.png"
 style="width:6.49097in;height:3.33333in" />
 
 Hasil Update
 
-<img src="/docs/media/18.png"
+<img src="media/18.png"
 style="width:6.5in;height:3.37014in" />
 
 Hasil Delete
 
-<img src="/docs/media/19.png"
+<img src="media/19.png"
 style="width:6.48125in;height:3.43542in" />
 
 **8. Evaluasi dan Post-Test**
