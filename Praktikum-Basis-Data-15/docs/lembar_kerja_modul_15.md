@@ -39,7 +39,7 @@ kelompok.
 
 > 1.1 Tinjau proses bisnis dan rancangan
 >
-> <img src="/docs/media/1.png"
+> <img src="docs/media/1.png"
 > style="width:6.49306in;height:4.77778in" />
 
 | **No.** | **Proses Bisnis Utama**                   | **Tabel di MySQL**                                           | **Struktur/Koleksi di DBMS Tujuan**                                                                                                          |
